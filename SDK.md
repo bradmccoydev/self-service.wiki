@@ -1,5 +1,12 @@
 # Self Service SDK
 
+## Approach
+* GoLang module
+
+
+
+***
+
 ## Components
 * Logging
 * AWS
