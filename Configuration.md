@@ -8,4 +8,4 @@
 | Item | Detail |
 |:---: | :---|
 | 1 | Use environment variables, config file or both?|
-| 2 | |
+| 2 | If config file, then what format: JSON, YAML, TOML ? |
