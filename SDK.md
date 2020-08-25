@@ -8,7 +8,7 @@
 
 
 ## Components
-* [Configuration management](Config Management)
+* [Configuration management](Configuration Management)
 * [Logging](Logging)
 * AWS
   - DynamoDB
