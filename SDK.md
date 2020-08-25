@@ -3,8 +3,8 @@
 ## Components
 * Logging
 * AWS
-** DynamoDB
-** Secrets Manager
-** SNS
+  - DynamoDB
+  - Secrets Manager
+  - SNS
 * Azure
 * GCP
