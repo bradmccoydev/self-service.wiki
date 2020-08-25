@@ -2,12 +2,13 @@
 
 ## Approach
 * GoLang module
+* Package for each component (see list below)
 
 
 
-***
 
 ## Components
+* Configuration management
 * Logging
 * AWS
   - DynamoDB
