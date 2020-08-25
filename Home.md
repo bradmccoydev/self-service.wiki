@@ -2,6 +2,6 @@
 
 
 ## Components
-Infrastructure
-SDK
-API
+* Infrastructure
+* SDK
+* API
