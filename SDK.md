@@ -9,7 +9,7 @@
 
 ## Components
 * Configuration management
-* Logging
+* [Logging](Logging)
 * AWS
   - DynamoDB
   - Secrets Manager
