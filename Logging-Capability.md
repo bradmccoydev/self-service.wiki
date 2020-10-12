@@ -1,0 +1,1 @@
+This Capability is for governing and consolidating logs. Each application will send logs as an event and that will be consumed and handled appropriately. We can also add custom logic per application to send to other log sources if teams require it.
