@@ -1,0 +1,1 @@
+The CI/CD capability is to govern how applications are deployed to the cloud
