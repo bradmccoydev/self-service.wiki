@@ -1,3 +1,6 @@
+# Naming Conventions
+Environment variables - Uppercase with underscores
+
 # Trunk Based Development
 
 In the trunk-based development model, all developers work on a single branch with open access to it. Often it’s simply the master branch. They commit code to it and run it. It’s super simple.
