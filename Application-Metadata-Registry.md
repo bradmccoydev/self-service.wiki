@@ -65,3 +65,6 @@ Type relates to if it is a Job or not, as we need to schedule the jobs
 ### version
 
 The version of the metadata, each time it changes the version changes for auditing persons and blue-green deployments.
+
+### Locked
+If the Application is locked, eg if it can only process one request at a time
